@@ -1,0 +1,107 @@
+/* ## Colors
+
+- Yellow: hsl(47, 88%, 63%)
+
+- White: hsl(0, 0%, 100%)
+
+- Gray 500: hsl(0, 0%, 42%)
+- Gray 950: hsl(0, 0%, 7%)
+
+## Typography
+
+### Body Copy
+
+- Font size (paragraph): 16px */
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --body-color: hsl(47, 88%, 63%);
+    --bg-color: hsl(0, 0%, 100%);
+    --radius: 20px;
+    --text-color1: hsl(0, 0%, 7%);
+    --text-color2: hsl(0, 0%, 42%);
+    --font-main: "Figtree", sans-serif;;
+}
+
+body {
+    background-color: var(--body-color);
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    font-family: var(--font-main);
+}
+
+.card {
+    background: var(--bg-color);
+    max-width: 400px;
+    border-radius: var(--radius);
+    padding: 2rem;
+    box-shadow: 20px 20px 0 -12px rgb(0, 0, 0, 0.8);
+}
+
+img {
+    border-radius: var(--radius);
+}
+
+h5 {
+    background-color: var(--body-color);
+    width: 25%;
+    padding-top: 0.3rem;
+    padding-bottom: 0.3rem;
+    margin: 1.2rem 0rem;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.card__top p {
+    color: var(--text-color1);
+}
+
+h2 {
+    margin: 1.2rem 0rem;
+    cursor: pointer;
+}
+
+h2:hover{
+    color: var(--body-color)
+}
+
+
+.text__paragraph {
+    color: var(--text-color2);
+    line-height: 1.4;
+}
+
+.card__author {
+    display: flex;
+    align-items: center;
+    margin-top: 1.2rem;
+}
+
+.author__img {
+    width: 30px;
+    height: auto;
+}
+
+@media screen and (max-width: 450px) {
+    .card {
+        max-width: 90%;
+        min-width: 250px;
+    }
+
+    img {
+        width: 100%;
+    }
+
+    h5 {
+        width: 25%;
+        font-size: 12px;
+        font-weight: 800;
+    }
+}
